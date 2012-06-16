@@ -10,3 +10,5 @@ Webkit
 ======
 
 - The default font size (i.e. if none other set) seems to be around 0.001px.
+- Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
+- Safari so far seems not to be able to load & parse an HTML document via AJAX. Only XML is supported, breaking the rendering from SVG (https://developer.mozilla.org/en/HTML_in_XMLHttpRequest)
