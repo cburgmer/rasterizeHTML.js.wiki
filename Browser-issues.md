@@ -3,6 +3,7 @@ This page tries to gather issues with current browsers when rendering HTML to a 
 Firefox
 =======
 
+- Background images need a workaround, https://bugzilla.mozilla.org/show_bug.cgi?id=789249
 - Background images are quite often only shown after a reload of the page.
 - The background image in example.html vanishes and re-appears in the phase of two keystrokes.
 
