@@ -1,27 +1,27 @@
 * Draw a page to the canvas.
 
-  ```rasterizeHTML.drawURL( url , canvas [, options] [, callback] )```
+  ```rasterizeHTML.drawURL( url [, canvas] [, options] [, callback] )```
 
 * Draw a HTML string to the canvas.
 
-  ```rasterizeHTML.drawHTML( html , canvas [, options] [, callback] )```
+  ```rasterizeHTML.drawHTML( html [, canvas] [, options] [, callback] )```
 
 * Draw a Document to the canvas.
 
-  ```rasterizeHTML.drawDocument( document , canvas [, options] [, callback] )```
+  ```rasterizeHTML.drawDocument( document [, canvas] [, options] [, callback] )```
 
 Parameters:
 * **url** a URL, or
 * **html** a string of HTML, or
 * **document** a Document object.
 
-Further parameters:
+Optional parameters:
 * **canvas** a HTML5 canvas node
 * **options** key/value pairs of further options
   * **baseUrl** the URL base of the HTML document which relative resources will be based on.
   * **cache** if set to false, it will force requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request.
-* **callback(canvas, failedResources)** optional callback, called when the canvas has been rendered.
-  * **canvas** the canvas, for convenience
+* **callback(image, failedResources)** callback function, called when the HTML has been rendered.
+  * **image** the rendered image
   * **failedResources** a list of resources that failed to load. See below.
 
 ### Failed resources list
