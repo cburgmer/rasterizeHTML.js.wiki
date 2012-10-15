@@ -18,6 +18,8 @@ Parameters:
 Optional parameters:
 * **canvas** a HTML5 canvas node
 * **options** key/value pairs of further options
+  * **width** the width of the rendered image, by default the width of the canvas, or '300' if not provided
+  * **height** the height of the rendered image, by default the height of the canvas, or '200' if not provided
   * **baseUrl** the URL base of the HTML document which relative resources will be based on.
   * **cache** if set to false, it will force requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request.
 * **callback(image, failedResources)** callback function, called when the HTML has been rendered.
