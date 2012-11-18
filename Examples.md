@@ -6,7 +6,7 @@ var canvas = document.getElementById("canvas"),
 rasterizeHTML.drawHTML(html, canvas);
 ```
 
-Demo: http://jsfiddle.net/cburgmer/E8fb2/
+Demo: http://jsfiddle.net/cburgmer/E8fb2/13/
 
 ## Putting the HTML on the canvas ourselves
 ```
@@ -20,4 +20,4 @@ rasterizeHTML.drawHTML(html, function (image) {
 
 ```
 
-Demo: http://jsfiddle.net/cburgmer/NfE3c/4/
+Demo: http://jsfiddle.net/cburgmer/NfE3c/8/
