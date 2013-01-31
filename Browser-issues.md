@@ -15,3 +15,8 @@ Webkit
 - Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
 - Safari has issues rendering a &lt;PRE&gt; with line breaks (see e.g. section "API" on http://cburgmer.github.com/rasterizeHTML.js/)
 - Safari so far seems not to be able to load & parse an HTML document via AJAX. Only XML is supported, breaking the rendering from SVG (https://developer.mozilla.org/en/HTML_in_XMLHttpRequest)
+
+Chrome
+======
+
+- Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
