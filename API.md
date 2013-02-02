@@ -21,6 +21,7 @@ Optional parameters:
   * **width** the width of the rendered image, by default the width of the canvas, or '300' if not provided
   * **height** the height of the rendered image, by default the height of the canvas, or '200' if not provided
   * **baseUrl** the URL base of the HTML document which relative resources will be based on.
+  * **executeJs** if set to true, it will execute JavaScript in the page/HTML string and wait for the onload event before drawing the content (not available for drawDocument)
   * **cache** if set to false, it will force requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request.
 * **callback(image, failedResources)** callback function, called when the HTML has been rendered.
   * **image** the rendered image
