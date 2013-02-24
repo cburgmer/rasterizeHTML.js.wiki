@@ -29,14 +29,16 @@ Optional parameters:
 
 ### Failed resources list
 The list of failed resources is returned in the following form:
-    ```{ resourceType: "TYPE_OF_RESOURCE", url: "THE_FAILED_URL" }```
+    ```{ resourceType: "TYPE_OF_RESOURCE", url: "THE_FAILED_URL", msg: "A_HUMAN_READABLE_MSG" }```
 
 Resource types:
   * _image_ an ```<img href="">```
   * _stylesheet_ a ```<link rel="stylesheet" href="">```
   * _backgroundImage_ a ```background-image: url("");```
   * _fontFace_ a ```@font-face { src: url("") }```
-  * _document_ a Document object (general error when the whole Document failed to render, no url will be specified)
+  * _script_ a ```<script src="">```
+  * _scriptExecution_ a script execution error message (no url specified)
+  * _document_ a Document object (general error when the whole Document failed to render, no url specified)
   * _page_ a HTML page (passed to ```rasterizeHTML.drawURL()```)
 
 ### Stability
