@@ -5,7 +5,7 @@ Firefox
 
 - <s>Background images need a workaround, https://bugzilla.mozilla.org/show_bug.cgi?id=789249</s> Fixed in 17.0
 - <s>Background images are quite often only shown after a reload of the page.</s> Fixed in 17.0
-- <s>The background image in example.html vanishes and re-appears in the phase of two keystrokes.</s> Fixed in 17.0
+- <s>The background image in example.html vanishes and re-appears in the phase of two keystrokes.</s> Fixed in 17.0, Kind of broken in 18.0, Fixed in 19.0
 
 Webkit
 ======
