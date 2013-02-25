@@ -13,10 +13,12 @@ Webkit
 - The default font size (i.e. if none other set) seems to be around 0.001px.
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, https://bugs.webkit.org/show_bug.cgi?id=17352
 - Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
-- Safari has issues rendering a &lt;PRE&gt; with line breaks (see e.g. section "API" on http://cburgmer.github.com/rasterizeHTML.js/)
-- Safari so far seems not to be able to load & parse an HTML document via AJAX. Only XML is supported, breaking the rendering from SVG (https://developer.mozilla.org/en/HTML_in_XMLHttpRequest)
 
-Chrome
-======
+### Chrome
 
 - Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
+
+### Safari
+
+- <s>Safari has issues rendering a &lt;PRE&gt; with line breaks (see e.g. section "API" on http://cburgmer.github.com/rasterizeHTML.js/)</s> Fixed in 6.0.2
+- Safari so far seems not to be able to load & parse an HTML document via AJAX. Only XML is supported, breaking the rendering from SVG (https://developer.mozilla.org/en/HTML_in_XMLHttpRequest)
