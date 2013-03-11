@@ -16,7 +16,7 @@ Webkit
 
 ### Chrome
 
-- Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
+- <s>Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas</s> (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
 
 ### Safari
 
