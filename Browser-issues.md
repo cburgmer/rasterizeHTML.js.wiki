@@ -17,6 +17,7 @@ Webkit
 ### Chrome
 
 - <s>Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas</s> (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
+- Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644. rasterizeHTML.js therefore uses https://github.com/NV/CSSOM as a fallback under Chrome.
 
 ### Safari
 
