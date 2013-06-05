@@ -13,6 +13,7 @@ Webkit
 - The default font size (i.e. if none other set) seems to be around 0.001px.
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, https://bugs.webkit.org/show_bug.cgi?id=17352
 - Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
+- SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39
 
 ### Chrome
 
