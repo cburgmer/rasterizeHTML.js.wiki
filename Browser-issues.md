@@ -27,5 +27,4 @@ Webkit
 
 IE
 ==
-
-No support at all up to IE10
+- No support at all up to IE10 and IE11 developer preview due to missing &lt;foreignObject&gt; support with SVGs (test case http://jsfiddle.net/cburgmer/d4MS6/2/)
