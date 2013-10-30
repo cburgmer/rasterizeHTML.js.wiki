@@ -22,6 +22,7 @@ Optional parameters:
   * **height** the height of the rendered image, by default the height of the canvas, or `'200'` if not provided
   * **baseUrl** the URL base of the HTML document which relative resources will be based on, default: `null`.
   * **executeJs** if set to `true`, it will execute JavaScript in the page/HTML string and wait for the onload event before drawing the content (not available for drawDocument), default: `false`.
+  * **executeJsTimeout** will wait the given amount of milliseconds before interrupting the execution of JavaScript. Will also wait if no script is running, default: `0`.
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
