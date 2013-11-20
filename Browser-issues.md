@@ -1,4 +1,9 @@
-This page tries to gather issues with current browsers when rendering HTML to a canvas through a SVG.
+This page tries to gather limitations and issues with current browsers when rendering HTML to a canvas through a SVG.
+
+*
+=
+- As any HTML is internally transformed into XHTML, XML limitations apply, including a limited character set and other corner cases, see [the xmlserializer wiki](https://github.com/cburgmer/xmlserializer/wiki).
+
 
 Firefox
 =======
@@ -6,7 +11,7 @@ Firefox
 - <s>Background images need a workaround, https://bugzilla.mozilla.org/show_bug.cgi?id=789249</s> Fixed in 17.0
 - <s>Background images are quite often only shown after a reload of the page.</s> Fixed in 17.0
 - <s>The background image in example.html vanishes and re-appears in the phase of two keystrokes.</s> Fixed in 17.0, Kind of broken in 18.0, Fixed in 19.0
-- XMLSerializer does not correctly serialize JavaScript and does not quote superfluous dashes in comments. We therefore fall back to http://cburgmer.github.io/xmlserializer/.
+- XMLSerializer has limited capabilities for HTML transformation (e.g. does not quote superfluous dashes in comments). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
 
 Webkit
 ======
@@ -15,7 +20,7 @@ Webkit
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, (Chrome https://code.google.com/p/chromium/issues/detail?id=294129, Safari https://bugs.webkit.org/show_bug.cgi?id=17352)
 - Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
 - SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39
-- XMLSerializer does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
+- The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
 
 ### Chrome
 
