@@ -48,6 +48,4 @@ Resource types:
 
 ### Stability
 
-rasterizeHTML.js is still in early development and as such might be subject to API changes.
-
 The library exposes some further methods whose interfaces will not be guaranteed to be stable over time.
