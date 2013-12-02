@@ -23,6 +23,8 @@ Optional parameters:
   * **baseUrl** the URL base of the HTML document which relative resources will be based on, default: `null`.
   * **executeJs** if set to `true`, it will execute JavaScript in the page/HTML string and wait for the onload event before drawing the content (not available for drawDocument), default: `false`.
   * **executeJsTimeout** will wait the given amount of milliseconds before interrupting the execution of JavaScript. Will also wait if no script is running, default: `0`.
+  * **hover** In 0.7.0: <u>a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null.</u>
+  * **active** In 0.7.0: <u>a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null.</u>
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
