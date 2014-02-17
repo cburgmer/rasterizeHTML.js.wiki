@@ -1,14 +1,14 @@
 * Draw a page to the canvas.
 
-  ```rasterizeHTML.drawURL( url [, canvas] [, options] [, callback] )```
+  ```rasterizeHTML.drawURL( url [, canvas] [, options] ).then(function ( renderResult ) { ... })```
 
 * Draw a HTML string to the canvas.
 
-  ```rasterizeHTML.drawHTML( html [, canvas] [, options] [, callback] )```
+  ```rasterizeHTML.drawHTML( html [, canvas] [, options] ).then(function ( renderResult ) { ... })```
 
 * Draw a Document to the canvas.
 
-  ```rasterizeHTML.drawDocument( document [, canvas] [, options] [, callback] )```
+  ```rasterizeHTML.drawDocument( document [, canvas] [, options] ).then(function ( renderResult ) { ... })```
 
 Parameters:
 * **url** a URL, or
@@ -30,8 +30,10 @@ Optional parameters:
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
       *  `'all'` will not employ any cache busting (default).
   * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API. Should be initialized with `'{}'`.
-* **callback(image, failedResources)** callback function, called when the HTML has been rendered.
-  * **image** the rendered image. If content overflows the specified viewport (defined by the width and height parameters or the canvas element's size) the image will have greater dimensions.
+* <s>**callback(image, failedResources)** callback function, called when the HTML has been rendered.</s> *deprecated*
+
+All methods return *a promise* that is fulfilled once the content is rendered. The `renderResult` object consists of
+  * **image** the resulting image rendered to the canvas. If content overflows the specified viewport (defined by the width and height parameters or the canvas element's size) the image will have greater dimensions.
   * **failedResources** a list of resources that failed to load. See below.
 
 ### Failed resources list
@@ -45,8 +47,12 @@ Resource types:
   * _fontFace_ a ```@font-face { src: url("") }```
   * _script_ a ```<script src="">```
   * _scriptExecution_ a script execution error message (no url specified)
-  * _document_ a Document object (general error when the whole Document failed to render, no url specified)
-  * _page_ a HTML page (passed to ```rasterizeHTML.drawURL()```)
+
+### Errors
+When rasterizeHTML.js cannot draw the provided item, the returned promise is rejected and the second function passed to `.then()` is executed with an error object `{message: "THE_MESSAGE"}` with the message being one out of:
+
+  * `"Error rendering page"` general error when the whole Document failed to render,
+  * `"Unable to load page"` when the URL passed to `drawURL` could not be loaded.
 
 ### Stability
 
