@@ -1,21 +1,29 @@
 * Draw a page to the canvas.
 
-  ```rasterizeHTML.drawURL( url [, canvas] [, options] ).then(function ( renderResult ) { ... })```
+  ```
+  rasterizeHTML.drawURL( url [, canvas] [, options] )
+  ```
 
 * Draw a HTML string to the canvas.
 
-  ```rasterizeHTML.drawHTML( html [, canvas] [, options] ).then(function ( renderResult ) { ... })```
+  ```
+  rasterizeHTML.drawHTML( html [, canvas] [, options] )
+  ```
 
 * Draw a Document to the canvas.
 
-  ```rasterizeHTML.drawDocument( document [, canvas] [, options] ).then(function ( renderResult ) { ... })```
+  ```
+  rasterizeHTML.drawDocument( document [, canvas] [, options] )
+  ```
 
-Parameters:
+###Parameters:
+
 * **url** a URL, or
 * **html** a string of HTML, or
 * **document** a Document object.
 
-Optional parameters:
+###Optional parameters:
+
 * **canvas** a HTML5 canvas node
 * **options** key/value pairs of further options
   * **width** the width of the viewport, by default the width of the canvas, or `'300'` if not provided.
@@ -30,13 +38,33 @@ Optional parameters:
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
       *  `'all'` will not employ any cache busting (default).
   * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API. Should be initialized with `'{}'`.
-* <s>**callback(image, failedResources)** callback function, called when the HTML has been rendered.</s> *deprecated*
+* <s>**callback(image, failedResources)** callback function, called when the HTML has been rendered.</s> *deprecated, use returned promise (see below)*
 
-All methods return *a promise* that is fulfilled once the content is rendered. The `renderResult` object consists of
+###Return value:
+
+All methods return [a promise](http://promises-aplus.github.io/promises-spec/) that is fulfilled once the content is rendered *or* rejected if drawing the provided item failed. The general call pattern for any of the methods is
+
+  ```js
+  rasterizeHTML.drawURL(url, canvas, options)
+      .then(function success(renderResult) {
+           ...
+      }, function error(e) {
+          ...
+      });
+  ```
+
+#### On success
+The `renderResult` object consists of
   * **image** the resulting image rendered to the canvas. If content overflows the specified viewport (defined by the width and height parameters or the canvas element's size) the image will have greater dimensions.
   * **failedResources** a list of resources that failed to load. See below.
 
-### Failed resources list
+#### On error
+On error the error handler is executed with the error `e` of the form `{message: "THE_MESSAGE"}` with the message being one out of
+
+  * `"Error rendering page"` general error if the whole Document failed to render,
+  * `"Unable to load page"` if the URL passed to `drawURL` could not be loaded.
+
+### Failed resources
 The list of failed resources is returned in the following form:
     ```{ resourceType: "TYPE_OF_RESOURCE", url: "THE_FAILED_URL", msg: "A_HUMAN_READABLE_MSG" }```
 
@@ -47,13 +75,11 @@ Resource types:
   * _fontFace_ a ```@font-face { src: url("") }```
   * _script_ a ```<script src="">```
   * _scriptExecution_ a script execution error message (no url specified)
-
-### Errors
-When rasterizeHTML.js cannot draw the provided item, the returned promise is rejected and the second function passed to `.then()` is executed with an error object `{message: "THE_MESSAGE"}` with the message being one out of:
-
-  * `"Error rendering page"` general error when the whole Document failed to render,
-  * `"Unable to load page"` when the URL passed to `drawURL` could not be loaded.
+  * <s>_document_ a Document object (general error when the whole Document failed to render, no url specified)</s> *only in deprecated callback*
+  * <s>_page_ a HTML page (passed to rasterizeHTML.drawURL())</s> *only in deprecated callback*
 
 ### Stability
 
 The library exposes some further methods whose interfaces will not be guaranteed to be stable over time.
+
+For questions, reach out to [@cburgmer on Twitter](https://twitter.com/cburgmer).
