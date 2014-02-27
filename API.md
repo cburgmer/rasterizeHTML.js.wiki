@@ -61,8 +61,9 @@ The `renderResult` object consists of
 #### On error
 On error the error handler is executed with the error `e` of the form `{message: "THE_MESSAGE"}` with the message being one out of
 
-  * `"Error rendering page"` general error if the whole Document failed to render,
-  * `"Unable to load page"` if the URL passed to `drawURL` could not be loaded.
+  * `"Unable to load page"` if the URL passed to `drawURL` could not be loaded,
+  * `"Error rendering page"` general error if the whole document failed to render,
+  * *In upcoming 0.9.0:* `"Invalid source"` <u>if the source has invalid syntax (and more specifically cannot be converted into the intermediate XHTML format needed to render the HTML).</u>
 
 ### Failed resources
 The list of failed resources is returned in the following form:
