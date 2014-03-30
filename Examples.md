@@ -14,10 +14,10 @@ var canvas = document.getElementById("canvas"),
     context = canvas.getContext('2d'),
     html = "<span>Some more HTML</span>";
 
-rasterizeHTML.drawHTML(html, function (image) {
-    context.drawImage(image, 10, 25);
+rasterizeHTML.drawHTML(html).then(function (renderResult) {
+    context.drawImage(renderResult.image, 10, 25);
 });
 
 ```
 
-Demo: http://jsfiddle.net/cburgmer/NfE3c/8/
+Demo: http://jsfiddle.net/cburgmer/NfE3c/166/
