@@ -21,18 +21,19 @@ Webkit
 - The default font size (i.e. if none other set) seems to be around 0.001px.
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, (Chrome https://code.google.com/p/chromium/issues/detail?id=294129, Safari https://bugs.webkit.org/show_bug.cgi?id=17352)
 - Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
-- SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39
 - The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
 
 ### Chrome
 
 - <s>Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas</s> (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
+- <s>SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39</s> (seems fixed in newer versions)
 - Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644. rasterizeHTML.js therefore uses https://github.com/NV/CSSOM as a fallback under Chrome.
 
 ### Safari
 
 - <s>Safari has issues rendering a &lt;PRE&gt; with line breaks (see e.g. section "API" on http://cburgmer.github.com/rasterizeHTML.js/)</s> Fixed in 6.0.2
 - <s>Safari so far seems not to be able to load & parse an HTML document via AJAX. Only XML is supported, breaking the rendering from SVG (https://developer.mozilla.org/en/HTML_in_XMLHttpRequest)</s> Fixed in recent versions
+- SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39
 
 IE
 ==
