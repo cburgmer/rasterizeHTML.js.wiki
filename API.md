@@ -57,7 +57,7 @@ All methods return [a promise](http://promises-aplus.github.io/promises-spec/) t
 #### On success
 The `renderResult` object consists of
   * **image** the resulting image rendered to the canvas. If content overflows the specified viewport (defined by the width and height parameters or the canvas element's size) the image will have greater dimensions.
-  * **failedResources** a list of resources that failed to load. See below.
+  * **errors** a list of resources that failed to load. See below.
 
 #### On error
 On error the error handler is executed with the error `e` of the form `{message: "THE_MESSAGE"}` with the message being one out of
