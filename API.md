@@ -80,8 +80,4 @@ Resource types:
   * <s>_document_ a Document object (general error when the whole Document failed to render, no url specified)</s> *only in deprecated callback*
   * <s>_page_ a HTML page (passed to rasterizeHTML.drawURL())</s> *only in deprecated callback*
 
-### Stability
-
-The library exposes some further methods whose interfaces will not be guaranteed to be stable over time.
-
 For questions, reach out to [@cburgmer on Twitter](https://twitter.com/cburgmer).
