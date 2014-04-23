@@ -31,7 +31,7 @@
   * **baseUrl** the URL base of the HTML document which relative resources will be based on, default: `null`.
   * **executeJs** if set to `true`, it will execute JavaScript in the page/HTML string and wait for the onload event before drawing the content (not available for drawDocument), default: `false`.
   * **executeJsTimeout** will wait the given amount of milliseconds before interrupting the execution of JavaScript. Will also wait if no script is running, default: `0`.
-  * **zoom** In 0.9.0: <u>a factor to zoom the displayed content by, default: `1`.</u>
+  * **zoom** a factor to zoom the displayed content by, default: `1`.
   * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null.
   * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null.
   * **cache** allows fine-tuning caching behaviour:
@@ -64,7 +64,7 @@ On error the error handler is executed with the error `e` of the form `{message:
 
   * `"Unable to load page"` if the URL passed to `drawURL` could not be loaded,
   * `"Error rendering page"` general error if the whole document failed to render,
-  * *In upcoming 0.9.0:* `"Invalid source"` <u>if the source has invalid syntax (and more specifically cannot be converted into the intermediate XHTML format needed to render the HTML).</u>
+  * `"Invalid source"` if the source has invalid syntax (and more specifically cannot be converted into the intermediate XHTML format needed to render the HTML).
 
 ### Failed resources
 The list of failed resources is returned in the following form:
