@@ -72,7 +72,7 @@ The list of failed resources is returned in the following form:
 
 Resource types:
   * _image_ an ```<img href="">```
-  * _stylesheet_ a ```<link rel="stylesheet" href="">```
+  * _stylesheet_ a ```<link rel="stylesheet" href="">``` or ```@import url("");```
   * _backgroundImage_ a ```background-image: url("");```
   * _fontFace_ a ```@font-face { src: url("") }```
   * _script_ a ```<script src="">```
