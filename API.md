@@ -32,8 +32,8 @@
   * **executeJs** if set to `true`, it will execute JavaScript in the page/HTML string and wait for the onload event before drawing the content (not available for drawDocument), default: `false`.
   * **executeJsTimeout** will wait the given amount of milliseconds before interrupting the execution of JavaScript. Will also wait if no script is running, default: `0`.
   * **zoom** a factor to zoom the displayed content by, default: `1`.
-  * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null.
-  * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null.
+  * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null. [See limitations below](#limitations)
+  * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null. [See limitations below](#limitations)
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
@@ -79,5 +79,9 @@ Resource types:
   * _scriptExecution_ a script execution error message (no url specified)
   * <s>_document_ a Document object (general error when the whole Document failed to render, no url specified)</s> *only in deprecated callback*
   * <s>_page_ a HTML page (passed to rasterizeHTML.drawURL())</s> *only in deprecated callback*
+
+###Limitations
+
+The way rasterizeHTML.js simulates ```:hover``` and ```:active``` selectors does not allow it to trigger user-agent specific preset stylesheets. This e.g. includes the button `outline` in Chrome or the `padding-left` offset in Firefox on active state.
 
 For questions, reach out to [@cburgmer on Twitter](https://twitter.com/cburgmer).
