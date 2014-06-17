@@ -17,10 +17,11 @@ Firefox
 https://bugzilla.mozilla.org/show_bug.cgi?id=925493
 - Executing JS that accesses the HTML5 history.pushState fails due to issue https://bugzilla.mozilla.org/show_bug.cgi?id=777526
 
-Webkit
-======
+Webkit origin
+=============
 
 - The default font size (i.e. if none other set) seems to be around 0.001px.
+- Margins collapse across `<foreignObject>` (Safari https://bugs.webkit.org/show_bug.cgi?id=23963)
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, (Chrome https://code.google.com/p/chromium/issues/detail?id=294129, Safari https://bugs.webkit.org/show_bug.cgi?id=17352)
 - Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
 - The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
