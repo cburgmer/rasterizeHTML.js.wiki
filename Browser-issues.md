@@ -11,7 +11,7 @@ Firefox
 - <s>Background images need a workaround, https://bugzilla.mozilla.org/show_bug.cgi?id=789249</s> Fixed in 17.0
 - <s>Background images are quite often only shown after a reload of the page.</s> Fixed in 17.0
 - <s>The background image in example.html vanishes and re-appears in the phase of two keystrokes.</s> Fixed in 17.0, Kind of broken in 18.0, Fixed in 19.0
-- XMLSerializer has limited capabilities for HTML transformation (e.g. does not quote superfluous dashes in comments). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
+- <s>XMLSerializer has limited capabilities for HTML transformation (e.g. does not quote superfluous dashes in comments).</s> Using our own implementation from http://cburgmer.github.io/xmlserializer/.
 - Loading and parsing HTML documents via XHR2 does not work with local files, https://bugzilla.mozilla.org/show_bug.cgi?id=942138
 - Documents loaded through XHR2 do not expose style sheets through CSSOM
 https://bugzilla.mozilla.org/show_bug.cgi?id=925493
@@ -21,16 +21,15 @@ Webkit origin
 =============
 
 - The default font size (i.e. if none other set) seems to be around 0.001px.
-- Margins collapse across `<foreignObject>` (Safari https://bugs.webkit.org/show_bug.cgi?id=23963)
+- <s>Margins collapse across `<foreignObject>`</s> (Safari https://bugs.webkit.org/show_bug.cgi?id=23963) Workaround implemented
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, (Chrome https://code.google.com/p/chromium/issues/detail?id=294129, Safari https://bugs.webkit.org/show_bug.cgi?id=17352)
-- Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.
-- The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768). We therefore fall back to http://cburgmer.github.io/xmlserializer/.
+- <s>Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.</s> Does not apply anymore to the current implementation
+- <s>The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768).</s> Using our own implementation from http://cburgmer.github.io/xmlserializer/.
 
 ### Chrome
 
-- <s>Content from large data URIs (just for a webfont?) seem to be rendered in the SVG, but not when drawn on a canvas</s> (see issues [#25](https://github.com/cburgmer/rasterizeHTML.js/issues/25))
 - <s>SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39</s> (seems fixed in newer versions)
-- Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644. rasterizeHTML.js therefore uses https://github.com/NV/CSSOM as a fallback under Chrome.
+- <s>Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644.</s> Falling back to https://github.com/NV/CSSOM
 
 ### Safari
 
