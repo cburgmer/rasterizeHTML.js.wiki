@@ -16,6 +16,7 @@ Firefox
 - Documents loaded through XHR2 do not expose style sheets through CSSOM
 https://bugzilla.mozilla.org/show_bug.cgi?id=925493
 - Executing JS that accesses the HTML5 history.pushState fails due to issue https://bugzilla.mozilla.org/show_bug.cgi?id=777526
+- Media queries trigger for the wrong size on retina displays for SVG in an &lt;img&gt; (https://bugzilla.mozilla.org/show_bug.cgi?id=986403, https://bugzilla.mozilla.org/show_bug.cgi?id=1056517)
 
 Webkit origin
 =============
