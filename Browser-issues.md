@@ -31,6 +31,7 @@ Webkit origin
 
 - <s>SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, resulting in https://github.com/cburgmer/rasterizeHTML.js/issues/39</s> (seems fixed in newer versions)
 - <s>Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644.</s> Falling back to https://github.com/NV/CSSOM
+- While `font-kerning: auto` is the default setting, Chrome can decide to treat kerning for normal text and text rendered in the SVG differently (see https://github.com/cburgmer/rasterizeHTML.js/issues/77). An easy work around is to apply `font-kerning: normal` to the document if the exact same treatment is required.
 
 ### Safari
 
