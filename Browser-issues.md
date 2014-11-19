@@ -26,6 +26,7 @@ Webkit origin
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, (Chrome https://code.google.com/p/chromium/issues/detail?id=294129, Safari https://bugs.webkit.org/show_bug.cgi?id=17352)
 - <s>Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.</s> Does not apply anymore to the current implementation
 - <s>The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768).</s> Using our own implementation from http://cburgmer.github.io/xmlserializer/.
+- Chrome & Safari handle tag name selectors in lowercase, matching any element independent of letter case. Firefox however only applies case insensitivity to HTML elements. See test case http://jsfiddle.net/cburgmer/9k56foy5/.
 
 ### Chrome
 
