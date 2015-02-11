@@ -21,7 +21,7 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=925493
 Webkit origin
 =============
 
-- The default font size (i.e. if none other set) seems to be around 0.001px.
+- The default font size (i.e. if none other set) seems to be around 0.001px (maybe https://code.google.com/p/chromium/issues/detail?id=348436).
 - <s>Margins collapse across `<foreignObject>`</s> (Safari https://bugs.webkit.org/show_bug.cgi?id=23963) Workaround implemented
 - Webkit browsers are not able to read from the canvas once a SVG is drawn from a data:uri, (Chrome https://code.google.com/p/chromium/issues/detail?id=294129, Safari https://bugs.webkit.org/show_bug.cgi?id=17352)
 - <s>Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.</s> Does not apply anymore to the current implementation
@@ -34,6 +34,7 @@ Webkit origin
 - <s>Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644.</s> Falling back to https://github.com/NV/CSSOM
 - While `font-kerning: auto` is the default setting, Chrome can decide to treat kerning for normal text and text rendered in the SVG differently (see https://github.com/cburgmer/rasterizeHTML.js/issues/77). An easy work around is to apply `font-kerning: normal` to the document if the exact same treatment is required.
 - The `sans-serif` font-family will not be applied and Chrome falls back to using the `serif` font (https://code.google.com/p/chromium/issues/detail?id=167760)
+- Media queries in `em` will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470).
 
 ### Safari
 
