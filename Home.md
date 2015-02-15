@@ -2,5 +2,6 @@ Welcome to the rasterizeHTML.js wiki!
 
 * [[API]] - Public API
 * [[Examples]] - Examples showing the usage
-* [[Browser issues]] - List of issues with current browsers when rendering HTML to a canvas through a SVG
+* [[Limitations]] - List of limitations of rasterizeHTML.js
+* [[Browser issues]] - List of past browser issues for reference
 
