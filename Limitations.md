@@ -23,6 +23,8 @@ Limitations of rasterizeHTML.js due to implementation details or browser bugs. A
 * Chrome & Safari handle tag name selectors in lowercase, matching any element independent of letter case. Firefox however only applies case insensitivity to HTML elements. (see https://github.com/cburgmer/rasterizeHTML.js/issues/91)
 
 ### Chrome
+* <s>Chrome is not able to read back from the canvas (when using data:uri)</s>
+* <s>SVGs will not render (SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, see https://github.com/cburgmer/rasterizeHTML.js/issues/39)</s>
 * While `font-kerning: auto` is the default setting, Chrome can decide to treat kerning for normal text and text rendered in the SVG differently (see https://github.com/cburgmer/rasterizeHTML.js/issues/77). An easy work around is to apply `font-kerning: normal` to the document if the exact same treatment is required.
 * The `sans-serif` font-family will not be applied and Chrome falls back to using the `serif` font (https://code.google.com/p/chromium/issues/detail?id=167760)
 * Media queries in `em` will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470).
