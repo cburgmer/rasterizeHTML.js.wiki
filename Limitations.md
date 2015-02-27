@@ -21,6 +21,7 @@ Limitations of rasterizeHTML.js due to implementation details or browser bugs. A
 * The default font size (i.e. if none other set) seems to be around 0.001px (maybe https://code.google.com/p/chromium/issues/detail?id=348436).
 * Composite transforms are not rendered correctly (see https://github.com/cburgmer/rasterizeHTML.js/issues/85). 
 * Chrome & Safari handle tag name selectors in lowercase, matching any element independent of letter case. Firefox however only applies case insensitivity to HTML elements. (see https://github.com/cburgmer/rasterizeHTML.js/issues/91)
+* CSS properties are automatically converted into their shorthand counterparts if available (e.g. border-style to border) and it seems that this behaviour exposes an issue when the original property's value may become invalid when included in the shorthand form (see https://github.com/cburgmer/rasterizeHTML.js/issues/90).
 
 ### Chrome
 * <s>Chrome is not able to read back from the canvas (when using data:uri)</s>
