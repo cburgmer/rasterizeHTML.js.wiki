@@ -34,12 +34,12 @@
   * **zoom** a factor to zoom the displayed content by, default: `1`.
   * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null. [See limitations below](#limitations)
   * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null. [See limitations below](#limitations)
+  * <u>**focus** a selector whose matched element receives a simulated focus to match `:focus` style rules, default: null. [See limitations below](#limitations) (in upcoming version)</u>
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
       *  `'all'` will not employ any cache busting (default).
   * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API. Should be initialized with `{}`.
-* <s>**callback(image, failedResources)** callback function, called when the HTML has been rendered.</s> *deprecated, use returned promise (see below)*
 
 ###Return value:
 
@@ -78,8 +78,6 @@ Resource types:
   * _fontFace_ a ```@font-face { src: url("") }```
   * _script_ a ```<script src="">```
   * _scriptExecution_ a script execution error message (no url specified)
-  * <s>_document_ a Document object (general error when the whole Document failed to render, no url specified)</s> *only in deprecated callback*
-  * <s>_page_ a HTML page (passed to rasterizeHTML.drawURL())</s> *only in deprecated callback*
 
 ###Limitations
 
