@@ -2,6 +2,7 @@ Limitations of rasterizeHTML.js due to implementation details or browser bugs. A
 
 ## General
 * All resources (HTML page, CSS, images, fonts and JS) that are needed for drawing the page can only be loaded if from the [same origin](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Same_origin_policy_for_JavaScript), unless techniques like [CORS](http://enable-cors.org) are used.
+* External resources that are created through JavaScript are not loaded (e.g. "lazy-loaded" images). To work around these resources could be provided inline instead.
 
 ## Yet unsupported HTML
 * External background-images on inline style declarations are not rendered ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
