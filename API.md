@@ -1,3 +1,5 @@
+_This document describes version 1.0.0._
+
 * Draw a page to the canvas.
 
   ```
@@ -34,7 +36,7 @@
   * **zoom** a factor to zoom the displayed content by, default: `1`.
   * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null. [See limitations below](#limitations)
   * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null. [See limitations below](#limitations)
-  * <u>**focus** a selector whose matched element receives a simulated focus to match `:focus` style rules, default: null. [See limitations below](#limitations) (in upcoming version)</u>
+  * **focus** a selector whose matched element receives a simulated focus to match `:focus` style rules, default: null. [See limitations below](#limitations)
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
@@ -57,7 +59,7 @@ All methods return [a promise](http://promises-aplus.github.io/promises-spec/) t
 #### On success
 The `renderResult` object consists of
   * **image** The resulting image rendered to the canvas. If content overflows the specified viewport (defined by the width and height parameters or the canvas element's size) the image will have greater dimensions.
-  * <u>**svg** The internal SVG representation of the rendered content. (in upcoming version)</u>
+  * **svg** The internal SVG representation of the rendered content.
   * **errors** A list of resources that failed to load. See below.
 
 #### On error
