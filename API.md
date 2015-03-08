@@ -12,7 +12,7 @@ _This document describes version 1.0.0._
   rasterizeHTML.drawHTML( html [, canvas] [, options] )
   ```
 
-* Draw a Document to the canvas.
+* Draw a [Document](https://developer.mozilla.org/en-US/docs/Web/API/Document) to the canvas.
 
   ```
   rasterizeHTML.drawDocument( document [, canvas] [, options] )
