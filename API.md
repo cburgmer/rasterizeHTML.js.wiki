@@ -33,10 +33,10 @@ _This document describes version 1.0.0._
   * **baseUrl** the URL base of the HTML document which relative resources will be based on, default: `null`.
   * **executeJs** if set to `true`, it will execute JavaScript in the page/HTML string and wait for the onload event before drawing the content (not available for drawDocument), default: `false`.
   * **executeJsTimeout** will wait the given amount of milliseconds before interrupting the execution of JavaScript. Will also wait if no script is running, default: `0`.
-  * **zoom** a factor to zoom the displayed content by, default: `1`.
-  * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null. [See limitations below](#limitations)
-  * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null. [See limitations below](#limitations)
-  * **focus** a selector whose matched element receives a simulated focus to match `:focus` style rules, default: null. [See limitations below](#limitations)
+  * **zoom** a factor to zoom the displayed content by, default: `1` ([see limitations for *zooming*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
+  * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
+  * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
+  * **focus** a selector whose matched element receives a simulated focus to match `:focus` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
@@ -83,6 +83,6 @@ Resource types:
 
 ###Limitations
 
-The way rasterizeHTML.js simulates ```:hover``` and ```:active``` selectors does not allow it to trigger user-agent specific preset stylesheets. This e.g. includes the button `outline` in Chrome or the `padding-left` offset in Firefox on active state.
+See [limitations](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)  for general limitations and those on a per user-agent basis.
 
 For questions, reach out to [@cburgmer on Twitter](https://twitter.com/cburgmer).
