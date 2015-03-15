@@ -15,6 +15,9 @@ Limitations of rasterizeHTML.js due to implementation details or browser bugs. A
 
 ## Browser issues
 
+### All
+* **Background** set on HTML or BODY are generally propagated up to be set on the whole canvas. This currently is not applied to documents inside `foreignObject` and thus the background is only applied to the element themselves (only spanning the size of the actual HTML/BODY element). (Firefox issue https://bugzilla.mozilla.org/show_bug.cgi?id=1143405)
+
 ### Firefox 
 * <s>Executing JS that accesses the HTML5 history.pushState fails due to issue https://bugzilla.mozilla.org/show_bug.cgi?id=777526</s>
 * **Media queries** trigger for the wrong size on retina displays for SVG in an &lt;img&gt; (https://bugzilla.mozilla.org/show_bug.cgi?id=986403, https://bugzilla.mozilla.org/show_bug.cgi?id=1056517)
