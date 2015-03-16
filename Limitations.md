@@ -9,6 +9,7 @@ _Pull request for fixing those limitations are welcome._
 
 ## Yet unsupported HTML
 * Neither the content of a **canvas** nor its actual size are correctly rendered.
+* *iframes* are not supported.
 * External background-images on **inline style** declarations are not rendered ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
 * Images defined in **srcset** are not loaded ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
 * **Media queries** defined on link elements are ignored ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
