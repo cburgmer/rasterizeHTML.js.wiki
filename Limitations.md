@@ -6,6 +6,7 @@ Limitations of rasterizeHTML.js due to implementation details or browser bugs. A
 * Options `hover`, `active`, `focus` will only apply user specified **pseudo-class styles** and not user-agent specific presets. This e.g. includes the button outline in Chrome or the padding-left offset in Firefox on active state.
 
 ## Yet unsupported HTML
+* Neither the content of a **canvas** nor its actual size are correctly rendered.
 * External background-images on **inline style** declarations are not rendered ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
 * Images defined in **srcset** are not loaded ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
 * **Media queries** defined on link elements are ignored ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
