@@ -1,5 +1,7 @@
 Limitations of rasterizeHTML.js due to implementation details or browser bugs. Also see [issues](https://github.com/cburgmer/rasterizeHTML.js/issues) for open issues. Brower issues that have a workaround implemented are listed under [Browser issues](https://github.com/cburgmer/rasterizeHTML.js/wiki/Browser-issues).
 
+_Pull request for fixing those limitations are welcome._
+
 ## General
 * All resources (HTML page, CSS, images, fonts and JS) that are needed for drawing the page can only be loaded if from the **[same origin](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Same_origin_policy_for_JavaScript)**, unless techniques like [CORS](http://enable-cors.org) are used.
 * External **resources created through JavaScript** are not loaded (e.g. "lazy-loaded" images). To work around these resources could be provided inline instead.
