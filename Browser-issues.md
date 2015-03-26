@@ -22,6 +22,7 @@ Webkit origin
 
 - Chrome can't set a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644. Falling back to https://github.com/NV/CSSOM
 - Reading from canvas after SVG from blob URL has been drawn fails (https://code.google.com/p/chromium/issues/detail?id=294129). Falling back to data:uri which has been made to work recently.
+- Media queries in `em` will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470).
 
 ### Safari
 
