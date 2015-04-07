@@ -6,6 +6,7 @@ _Pull request for fixing those limitations are welcome._
 * All resources (HTML page, CSS, images, fonts and JS) that are needed for drawing the page can only be loaded if from the **[same origin](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Same_origin_policy_for_JavaScript)**, unless techniques like [CORS](http://enable-cors.org) are used.
 * External **resources created through JavaScript** are not loaded (e.g. "lazy-loaded" images). To work around these resources could be provided inline instead.
 * Options `hover`, `active`, `focus` will only apply user specified **pseudo-class styles** and not user-agent specific presets. This e.g. includes the button outline in Chrome or the padding-left offset in Firefox on active state.
+* Manipulating `scrollTop` or similar attributes will have no effect on the visible viewport area.
 
 ## Yet unsupported HTML
 * Neither the content of a **canvas** nor its actual size are correctly rendered.
