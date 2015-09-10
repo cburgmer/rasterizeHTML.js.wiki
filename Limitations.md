@@ -38,8 +38,8 @@ _Pull request for fixing those limitations are welcome._
 * <s>Chrome is not able to read back from the canvas (when using data:uri)</s>
 * <s>SVGs will not render (SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, see https://github.com/cburgmer/rasterizeHTML.js/issues/39)</s>
 * <s>**Media queries in `em`** will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470)</s> (workaround provided).
+* <s>The `sans-serif` **font-family** will not be applied and Chrome falls back to using the `serif` font (https://code.google.com/p/chromium/issues/detail?id=167760)</s>
 * While `font-kerning: auto` is the default setting, Chrome can decide to treat **kerning** for normal text and text rendered in the SVG differently (see https://github.com/cburgmer/rasterizeHTML.js/issues/77). An easy work around is to apply `font-kerning: normal` to the document if the exact same treatment is required.
-* The `sans-serif` **font-family** will not be applied and Chrome falls back to using the `serif` font (https://code.google.com/p/chromium/issues/detail?id=167760)
 
 #### Safari
 * Webkit is not able to **read back from the canvas** (https://bugs.webkit.org/show_bug.cgi?id=17352)
