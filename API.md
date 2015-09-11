@@ -1,4 +1,4 @@
-_This document describes version 1.0.0._
+_This document describes version 1.1.0._
 
 * Draw a page to the canvas.
 
@@ -63,11 +63,13 @@ The `renderResult` object consists of
   * **errors** A list of resources that failed to load. See below.
 
 #### On error
-On error the error handler is executed with the error `e` of the form `{message: "THE_MESSAGE"}` with the message being one out of
+On error the error handler is executed with the error `e` of the form `{message: "THE_MESSAGE", originalError: obj}` with the message being (amongst others):
 
   * `"Unable to load page"` if the URL passed to `drawURL` could not be loaded,
   * `"Error rendering page"` general error if the whole document failed to render,
   * `"Invalid source"` if the source has invalid syntax (and more specifically cannot be converted into the intermediate XHTML format needed to render the HTML).
+
+(<u>in upcoming 1.2.0</u>) The optional field `originalError` provides the underlying error, with more details.
 
 ### Failed resources
 The list of failed resources is returned in the following form:
