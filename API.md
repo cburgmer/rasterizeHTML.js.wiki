@@ -37,6 +37,7 @@ _This document describes version 1.2.0._
   * **hover** a selector whose matched element receives a simulated mouse hover to match `:hover` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
   * **active** a selector whose matched element receives a simulated user activation to match `:active` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
   * **focus** a selector whose matched element receives a simulated focus to match `:focus` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
+  * **target** a selector whose matched element receives a simulated target activation to match `:target` style rules, default: null ([see limitations for *pseudo-class styles*](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)).
   * **cache** allows fine-tuning caching behaviour:
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls and caches repeated calls to the same URL,
