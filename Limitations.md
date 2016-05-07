@@ -42,8 +42,8 @@ _Pull request for fixing those limitations are welcome._
 * While `font-kerning: auto` is the default setting, Chrome can decide to treat **kerning** for normal text and text rendered in the SVG differently (see https://github.com/cburgmer/rasterizeHTML.js/issues/77). An easy work around is to apply `font-kerning: normal` to the document if the exact same treatment is required.
 
 #### Safari
+* <s>**SVGs** will not render (SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, see https://github.com/cburgmer/rasterizeHTML.js/issues/39)</s>
 * Webkit is not able to **read back from the canvas** (https://bugs.webkit.org/show_bug.cgi?id=17352)
-* **SVGs** will not render (SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, see https://github.com/cburgmer/rasterizeHTML.js/issues/39)
 * Images (img & background-img) do not load under unclear circumstances. It might help to preload the relevant images, e.g. as background image in a div with height 0. (https://github.com/cburgmer/rasterizeHTML.js/issues/81)
 
 ### IE
