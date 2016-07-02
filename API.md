@@ -42,7 +42,7 @@ _This document describes version 1.2.0._
       * `'none'` forces requested pages not to be cached by the browser by adding a unique query string in the form of ```"?_=[timestamp]"``` to each request,
       * `'repeated'` forces a non-cached load for initial calls, while allowing the browser to cache repeated calls to the same URL,
       *  `'all'` will not employ any cache busting (default).
-  * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API. Should be initialized with `{}`.
+  * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API and `cache` set to some value other than `none`. Should be initialized with `{}`.
 
 ###Return value:
 
