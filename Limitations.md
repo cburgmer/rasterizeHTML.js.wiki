@@ -8,7 +8,7 @@ _Pull request for fixing those limitations are welcome._
 * Options `hover`, `active`, `focus` will only apply user specified **pseudo-class styles** and not user-agent specific presets. This e.g. includes the button outline in Chrome or the padding-left offset in Firefox on active state.
 * Manipulating `scrollTop` or similar attributes will have no effect on the visible viewport area.
 
-## Yet unsupported HTML
+## Currently unsupported HTML
 * Neither the content of a **canvas** nor its actual size are correctly rendered.
 * **iframes** are not supported.
 * External background-images on **inline style** declarations are not rendered ([see inlineresources](https://github.com/cburgmer/inlineresources#limitations)).
