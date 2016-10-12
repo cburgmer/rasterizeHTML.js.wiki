@@ -30,4 +30,4 @@ https://bugs.chromium.org/p/chromium/issues/detail?id=588129, see above. Falling
 
 - <s>Safari has issues rendering a &lt;PRE&gt; with line breaks (see e.g. section "API" on http://cburgmer.github.com/rasterizeHTML.js/)</s> Fixed in 6.0.2
 - <s>Safari so far seems not to be able to load & parse an HTML document via AJAX. Only XML is supported, breaking the rendering from SVG (https://developer.mozilla.org/en/HTML_in_XMLHttpRequest)</s> Fixed in recent versions
-- `<style>` elements in Safari trigger an error when processing a document (https://bugs.webkit.org/show_bug.cgi?id=163324, work around provided in https://github.com/cburgmer/rasterizeHTML.js/issues/158)
+- `<style>` elements inside SVGs in Safari have their `sheet` attribute undefined (https://bugs.webkit.org/show_bug.cgi?id=163324, work around provided in https://github.com/cburgmer/rasterizeHTML.js/issues/158)
