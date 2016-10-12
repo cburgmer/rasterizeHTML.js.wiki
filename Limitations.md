@@ -44,7 +44,7 @@ _Pull request for working around those limitations are welcome._
 #### Safari
 * Webkit is not able to **read back from the canvas** (https://bugs.webkit.org/show_bug.cgi?id=17352)
 * Images (img & background-img) do not load under unclear circumstances. It might help to preload the relevant images, e.g. as background image in a div with height 0. (https://github.com/cburgmer/rasterizeHTML.js/issues/81)
-* `<style>` elements in Safari trigger an error when processing a document (https://github.com/cburgmer/rasterizeHTML.js/issues/158)
+* `<style>` elements in Safari trigger an error when processing a document (https://github.com/cburgmer/rasterizeHTML.js/issues/158, https://bugs.webkit.org/show_bug.cgi?id=163324)
 
 ### IE
 * **No support** at all up to IE11 due to missing &lt;foreignObject&gt; support with SVGs (test case http://jsfiddle.net/cburgmer/d4MS6/2/). [Currently in development](http://status.modern.ie/svgforeignobjectelement).
