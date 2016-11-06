@@ -14,6 +14,7 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=925493 (the negation is possibly a 
 Webkit origin
 =============
 
+- <s>The default font size (i.e. if none other set) seems to be around 0.001px (maybe https://code.google.com/p/chromium/issues/detail?id=348436 and https://bugs.webkit.org/show_bug.cgi?id=68090).</s> fixed upstream
 - Margins collapse across `<foreignObject>` (Safari https://bugs.webkit.org/show_bug.cgi?id=23963) Workaround implemented
 - <s>Chrome & Safari seem to ignore the first style rule when rendering SVG. However this does not seem to affect the rasterized result.</s> Does not apply anymore to the current implementation
 - The XMLSerializer interface does not require HTML documents to be serialized into XHTML and consequently this is not supported under Webkit (https://bugs.webkit.org/show_bug.cgi?id=47768). Using our own implementation from http://cburgmer.github.io/xmlserializer/.
@@ -25,7 +26,9 @@ Webkit origin
 https://bugs.chromium.org/p/chromium/issues/detail?id=588129.</s>
 - Chrome can't set a ```backgroundImage``` URL on a style rule: https://bugs.chromium.org/p/chromium/issues/detail?id=660663. Falling back to https://github.com/NV/CSSOM
 - Reading from canvas after SVG from blob URL has been drawn fails (https://code.google.com/p/chromium/issues/detail?id=294129). Falling back to data:uri which has been made to work recently.
-- Media queries in `em` will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470).
+- <s>Media queries in `em` will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470).</s> workaround provided and fixed upstream in the meantime
+* <s>Chrome is not able to read back from the canvas (when using data:uri)</s> fixed upstream
+* <s>The `sans-serif` **font-family** will not be applied and Chrome falls back to using the `serif` font (https://code.google.com/p/chromium/issues/detail?id=167760)</s> fixed upstream
 
 ### Safari
 
