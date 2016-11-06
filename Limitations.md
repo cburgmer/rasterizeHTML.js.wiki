@@ -1,4 +1,4 @@
-Limitations of rasterizeHTML.js due to implementation details or browser bugs. Also see [issues](https://github.com/cburgmer/rasterizeHTML.js/issues) for open issues. Brower issues that have a workaround implemented are listed under [Browser issues](https://github.com/cburgmer/rasterizeHTML.js/wiki/Browser-issues).
+Limitations of rasterizeHTML.js due to implementation details or browser bugs. Also see [issues](https://github.com/cburgmer/rasterizeHTML.js/issues) for open issues. Browser issues that have a workaround implemented are listed under [Browser issues](https://github.com/cburgmer/rasterizeHTML.js/wiki/Browser-issues).
 
 _Pull request for working around those limitations are welcome._
 
