@@ -29,16 +29,12 @@ _Pull request for working around those limitations are welcome._
 
 ### Webkit origin
 * <s>**SVGs** will not render (SVGs inside a ```<foreignObject>``` of another SVG are not rendered when included via an ```<img>```, see https://github.com/cburgmer/rasterizeHTML.js/issues/39)</s>
-* The **default font size** (i.e. if none other set) seems to be around 0.001px (maybe https://code.google.com/p/chromium/issues/detail?id=348436 and https://bugs.webkit.org/show_bug.cgi?id=68090).
 * The **zooming option** will not work correctly for HTML elements that generate a [stacking context](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Understanding_z_index/The_stacking_context) (e.g. `position`, `transform`, `opacity`, due to https://code.google.com/p/chromium/issues/detail?id=467308).
 * **Composite transforms** are not rendered correctly (see https://github.com/cburgmer/rasterizeHTML.js/issues/85). 
 * Chrome & Safari handle tag name selectors in lowercase, matching any element independent of letter case. Firefox however only applies **case insensitivity** to HTML elements. (see https://github.com/cburgmer/rasterizeHTML.js/issues/91)
 * CSS properties are automatically converted into their shorthand counterparts if available (e.g. border-style to border) and it seems that this behaviour exposes an issue when the original property's value may become invalid when included in the shorthand form (see https://github.com/cburgmer/rasterizeHTML.js/issues/90).
 
 ### Chrome
-* <s>Chrome is not able to read back from the canvas (when using data:uri)</s>
-* <s>**Media queries in `em`** will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470)</s> (workaround provided).
-* <s>The `sans-serif` **font-family** will not be applied and Chrome falls back to using the `serif` font (https://code.google.com/p/chromium/issues/detail?id=167760)</s>
 * While `font-kerning: auto` is the default setting, Chrome can decide to treat **kerning** for normal text and text rendered in the SVG differently (see https://github.com/cburgmer/rasterizeHTML.js/issues/77). An easy work around is to apply `font-kerning: normal` to the document if the exact same treatment is required.
 
 #### Safari
