@@ -1,4 +1,4 @@
-This page tries to gather limitations and issues with current browsers that make developing rasterizeHTML.js difficult at times. For outstanding browser bugs that limit the current use of the library see [Limitations](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations).
+Developer reference. This page tries to gather limitations and issues with current browsers that make developing rasterizeHTML.js difficult at times. For outstanding browser bugs that limit the current use of the library see [Limitations](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations).
 
 Firefox
 =======
