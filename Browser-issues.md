@@ -24,7 +24,7 @@ Webkit origin
 - <s>Chrome can't parse a ```backgroundImage``` URL on a dynamically created ```<style>``` element: http://code.google.com/p/chromium/issues/detail?id=161644.</s>
 - <s>Chrome can't set a ```font-face``` URL on a dynamically created ```<style>``` element: 
 https://bugs.chromium.org/p/chromium/issues/detail?id=588129.</s>
-- Chrome can't set a ```backgroundImage``` URL on a style rule: https://bugs.chromium.org/p/chromium/issues/detail?id=660663. Falling back to https://github.com/NV/CSSOM
+- <s>Chrome can't set a ```backgroundImage``` URL on a style rule: https://bugs.chromium.org/p/chromium/issues/detail?id=660663.</s>
 - Reading from canvas after SVG from blob URL has been drawn fails (https://code.google.com/p/chromium/issues/detail?id=294129). Falling back to data:uri which has been made to work recently.
 - <s>Media queries in `em` will not work and need to be expressed in `px` instead (https://code.google.com/p/chromium/issues/detail?id=404470).</s> workaround provided and fixed upstream in the meantime
 * <s>Chrome is not able to read back from the canvas (when using data:uri)</s> fixed upstream
