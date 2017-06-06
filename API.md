@@ -18,13 +18,13 @@ _This document describes version 1.2.0._
   rasterizeHTML.drawDocument( document [, canvas] [, options] )
   ```
 
-###Parameters:
+### Parameters:
 
 * **url** a URL, or
 * **html** a string of HTML, or
 * **document** a Document object.
 
-###Optional parameters:
+### Optional parameters:
 
 * **canvas** a HTML5 canvas node
 * **options** key/value pairs of further options
@@ -44,7 +44,7 @@ _This document describes version 1.2.0._
       *  `'all'` will not employ any cache busting (default).
   * **cacheBucket** an object holding the library's own in-memory cache. Only effective in reuse between several calls to the API and `cache` set to some value other than `none`. Should be initialized with `{}`.
 
-###Return value:
+### Return value:
 
 All methods return [a promise](http://promises-aplus.github.io/promises-spec/) that is fulfilled once the content is rendered *or* rejected if drawing the provided item failed. The general call pattern for any of the methods is
 
@@ -84,7 +84,7 @@ Resource types:
   * _script_ a ```<script src="">```
   * _scriptExecution_ a script execution error message (no url specified)
 
-###Limitations
+### Limitations
 
 See [limitations](https://github.com/cburgmer/rasterizeHTML.js/wiki/Limitations)  for general limitations and those on a per user-agent basis.
 
